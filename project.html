@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title> Register page</title>
+<style>
+  input{border-width: 5px; border-radius: 10px;
+         
+    }
+    .container{
+        border-color: rgb(170, 166, 166); background-color:rgb(201, 247, 201); justify-content: center; box-sizing: border-box;
+        align-items: center;
+        border:solid;
+        justify-self: center;
+        display: flex;
+       border-width: 2px;
+       font-size: 20px;
+    }
+</style>
+    </head>
+    <body>
+        <div class="container">
+        
+            
+            <form>
+                <h1>Add employee</h1>
+                <div>
+                    <label for="Employee name">Employee name</label><br>
+     <input type="text" name="Employee name" placeholder="enter Employee name">
+                </div>
+                <br>
+                <div>
+                    <label for="Email"> Email</label><br>
+                    <input type="text" name="Email" placeholder="Enter Email">
+                </div>
+                <br>
+                <div>
+                    <label for="password">Date of birth</label><br>
+                    <input type="date" name="date" placeholder="DD/MM/YYYY">
+                </div>
+                <br>
+                <div>
+                    <label for="place of birth">Place of birth</label> <br>
+                    <input type="text" name="place" placeholder="Enter place pf birth">
+                 </div>
+                 <br>
+                 <div>
+                    <label for="department">Department</label><br>
+                     <select id="department" name="department">
+                        <option value="it unit">IT UNIT</option>
+                        <option value="printing">PRINTING</option>
+                        <option value="human resource">HUMAN  RESOURCE</option>
+                        <option value="accounting">ACCOUNTING</option>
+                        <option value="marketing">MARKETING</option>
+                        <option value="workshop">WORKSHOP</option>
+                    </select>
+                    
+                 </div>
+                 <br>
+                 <div>
+                    <label for="password">Password</label><br>
+                    <input type="text" name="password" placeholder="Enter your password">
+                 </div>
+                 <br>
+                 <div>
+                    <label for="password">Confirm password</label><br>
+                    <input type="text" name="confirm your password" placeholder="Confirm your password">
+                 </div><br>
+                 <a href="Login.html">  Already have an account ? Log In </a>
+                  <br>
+                 <button type="register">
+                    <a href="Login.html">Register</a> </button>
+                 
+            </form>
+        </div>
+    </div>
+    </body>
+</html>
